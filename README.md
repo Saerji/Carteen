@@ -8,6 +8,10 @@
 
 Carteen is a Java-based canteen cart and order history system. It allows students to select a canteen shop, browse its products, add items to a cart, place an order, and review previous orders. The system provides a Swing graphical user interface (GUI) and a console interface, both built on the same model and service classes.
 
+### UML Class Diagram
+
+![UML Class Diagram](docs/UMLDiagram.png)
+
 ## 3. Problem Being Addressed
 
 Waiting in line at the canteen consumes break time, and students often do not know the total cost of their meal until they reach the counter. Students also have no convenient way to review their previous orders. Carteen allows students to prepare an order in advance, view the running total, and consult their order history.
